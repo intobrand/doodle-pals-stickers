@@ -1,9 +1,9 @@
 {
   "name": "doodle-pals-stickers",
   "title": "Doodle Pals Stickers",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "category": "sticker",
-  "count": 27,
+  "count": 45,
   "everyday_count": 16,
   "christmas_count": 11,
   "canvas_static_px": 512,
@@ -32,5 +32,7 @@
     "mist": "#BAB7C2"
   },
   "license": "intobrand Free Commercial License v1.0",
-  "homepage": "https://intobrand.design/stickers/doodle-pals"
+  "homepage": "https://intobrand.design/stickers/doodle-pals",
+  "newyear_count": 9,
+  "fruit_count": 9
 }

@@ -1,7 +1,7 @@
 {
   "name": "doodle-pals-stickers",
-  "version": "1.1.1",
-  "count": 27,
+  "version": "1.2.0",
+  "count": 45,
   "canvas_static_px": 512,
   "canvas_export_px": 320,
   "frames": 12,
@@ -706,6 +706,474 @@
         "webp": "0f4af0ddc422330c6487b822f2cc378a99b338ecccfaa941553fbf1c4d68afd7",
         "apng": "1bb809c103a5545f11051cd058124db1267228f4e657feffb4ce8a597801713b",
         "gif": "a9e16fde9728e5c72ca3b4f224139be347ae6c53fde11ef04dfa6875cbf915ec"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny01-lion-dance-cat",
+      "title": "Lion Dance Cat",
+      "category": "animals",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny01-lion-dance-cat.svg",
+        "apng": "assets/apng/ny01-lion-dance-cat.png",
+        "webp": "assets/webp/ny01-lion-dance-cat.webp",
+        "gif": "assets/gif/ny01-lion-dance-cat.gif"
+      },
+      "sizes_bytes": {
+        "svg": 19606,
+        "apng": 124748,
+        "webp": 87028,
+        "gif": 60966
+      },
+      "sha256": {
+        "svg": "0bd317b8620ef9b36360b09e7ef4340c588135aaf2e01914bbab365abc15f8bb",
+        "apng": "ebdeaf72b54f656b704518fa2b22cc592ccd2eb221f1558008ee3d8dfb4d508f",
+        "webp": "8077e95e0a2c3525da531a2fded81e3b617e2b2094d73de92ae3e8b6aaf01543",
+        "gif": "c34bb76c5a642852f420cb95c757ce5a52b07f9a35900de79d3d2ebd6c055245"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny03-lucky-bunny",
+      "title": "Lucky Bunny",
+      "category": "animals",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny03-lucky-bunny.svg",
+        "apng": "assets/apng/ny03-lucky-bunny.png",
+        "webp": "assets/webp/ny03-lucky-bunny.webp",
+        "gif": "assets/gif/ny03-lucky-bunny.gif"
+      },
+      "sizes_bytes": {
+        "svg": 24768,
+        "apng": 130240,
+        "webp": 74866,
+        "gif": 65619
+      },
+      "sha256": {
+        "svg": "e52d0b126783c47cafc6219e2371c8608f8e21c2cea94cdc1ac7b199b04c38a0",
+        "apng": "896ae0f9075234fff096cfccc176d894dc001ad69bf0f2e67daed76355e68855",
+        "webp": "1145485e89aab6a41d025faa99a6c393b1c06c7f85ac1a8923ca6338d3b0b915",
+        "gif": "60dacc96837d418133e7541a892c5f0a76545433bd22953e90a24a2bdada2459"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny04-red-lantern-pal",
+      "title": "Red Lantern Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny04-red-lantern-pal.svg",
+        "apng": "assets/apng/ny04-red-lantern-pal.png",
+        "webp": "assets/webp/ny04-red-lantern-pal.webp",
+        "gif": "assets/gif/ny04-red-lantern-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 14702,
+        "apng": 85342,
+        "webp": 61824,
+        "gif": 43644
+      },
+      "sha256": {
+        "svg": "019f17ec644d3372a5d8783cfeae1432cb4862c148ee0e233ce327abfe251c72",
+        "apng": "785d8f1270f140453a7f24b53307f191ba06e31d3cfac49a65038d97e482b653",
+        "webp": "ed16bb0fb2b43edb3d6289e4d841be462d8b642b72b126a7b5be4067789dd516",
+        "gif": "c5311b5ce4a5cdec5432c129c662675fd427b37c5f121d159d176f49f4cade8b"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny05-hongbao-pal",
+      "title": "Hongbao Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny05-hongbao-pal.svg",
+        "apng": "assets/apng/ny05-hongbao-pal.png",
+        "webp": "assets/webp/ny05-hongbao-pal.webp",
+        "gif": "assets/gif/ny05-hongbao-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10646,
+        "apng": 77727,
+        "webp": 53140,
+        "gif": 34473
+      },
+      "sha256": {
+        "svg": "2f52c0be4803bbe08a0b221ac3b555dd9e1127546c6287acef7e30902e39f11b",
+        "apng": "3d3b19dac5d4813205a8a3227bb3f5998ae93b888722066ec0a3bbe077ac0ba0",
+        "webp": "e663d17d1d9dfaf10859990580344eedc3a5f36364a527398e2f7ff3beff2251",
+        "gif": "cf8c792f38a2b42fa7107e4d8b25859ec5c794ac37e25acb0ac5592842637fdc"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny06-gold-ingot-pal",
+      "title": "Gold Ingot Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny06-gold-ingot-pal.svg",
+        "apng": "assets/apng/ny06-gold-ingot-pal.png",
+        "webp": "assets/webp/ny06-gold-ingot-pal.webp",
+        "gif": "assets/gif/ny06-gold-ingot-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 9789,
+        "apng": 75660,
+        "webp": 54934,
+        "gif": 32571
+      },
+      "sha256": {
+        "svg": "340dbfc757ab6b0ba567b170c983eead2d923d41f50712a6d8529776dd1a58b2",
+        "apng": "9f1e9a9589678598804ad625e87f95b5766812896bd8ac1eb49bb74914c8d83f",
+        "webp": "e1d7a755065c4311b0b19d63782d5980be05a81d139bd0f56b3e97dd4b49042a",
+        "gif": "56668e6831743572f1d0db1a16d9fe852277398e6b1759cc8f3f0765ecc3f9aa"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny07-firecracker-pal",
+      "title": "Firecracker Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny07-firecracker-pal.svg",
+        "apng": "assets/apng/ny07-firecracker-pal.png",
+        "webp": "assets/webp/ny07-firecracker-pal.webp",
+        "gif": "assets/gif/ny07-firecracker-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10986,
+        "apng": 84860,
+        "webp": 58818,
+        "gif": 35199
+      },
+      "sha256": {
+        "svg": "b60360fd51443528fd6f468792dea2193c9ef0eb4ab9fccd88af69cbfc4e4266",
+        "apng": "eec7ff53b7b5a1b11ebbfb92dada3eb09f0b3e57cf1c7d88abe85f05bcf148e3",
+        "webp": "5faff8e6f8e9a5b81f4a907dc64585fb907d29ab0279f6ccaf92a2664a37c553",
+        "gif": "e09703157e7d6d4fd93e909ba1ce00b32773e9dd8e6639eba97ecc3b6a0d0e94"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny08-dumpling-pal",
+      "title": "Dumpling Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny08-dumpling-pal.svg",
+        "apng": "assets/apng/ny08-dumpling-pal.png",
+        "webp": "assets/webp/ny08-dumpling-pal.webp",
+        "gif": "assets/gif/ny08-dumpling-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 16911,
+        "apng": 96188,
+        "webp": 55142,
+        "gif": 41397
+      },
+      "sha256": {
+        "svg": "0f73012f970af99a90f256850cbe963eaa07c2407c2c3a4878b2d07e40487898",
+        "apng": "b097f41d30e6fc144378ea78327d3d7267edb803d64ffc9a876bace804b97f9e",
+        "webp": "d605ca188e1974ca65d11ab0cc2328d8eb8a8e9437a7751b9f99c0d2f64693bd",
+        "gif": "7c7872b93369909ead4009adbdb8838d0b2049b2e5f50000514aab5c5b5264d0"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny09-persimmon-pal",
+      "title": "Persimmon Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny09-persimmon-pal.svg",
+        "apng": "assets/apng/ny09-persimmon-pal.png",
+        "webp": "assets/webp/ny09-persimmon-pal.webp",
+        "gif": "assets/gif/ny09-persimmon-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 9661,
+        "apng": 77726,
+        "webp": 52288,
+        "gif": 37169
+      },
+      "sha256": {
+        "svg": "249cef67f4c30c86d8492a0746bda242b8f9a266bcdff7af0c145402fe01561d",
+        "apng": "75715e347e10e72e8ca073d9ca7b4644225901af91269b5f7d271078d388b09e",
+        "webp": "b661ece34267d11b3b16702023ba841d67c1b07a03114fe3a3c71c7e9e92233d",
+        "gif": "d9ae0e39507ea2e19697d5a94e104a055982595c9ddef3fe14d5fcf0b80e8eb4"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "ny10-lucky-orange-pal",
+      "title": "Lucky Orange Pal",
+      "category": "objects",
+      "theme": "newyear",
+      "files": {
+        "svg": "assets/svg/ny10-lucky-orange-pal.svg",
+        "apng": "assets/apng/ny10-lucky-orange-pal.png",
+        "webp": "assets/webp/ny10-lucky-orange-pal.webp",
+        "gif": "assets/gif/ny10-lucky-orange-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10275,
+        "apng": 87229,
+        "webp": 55532,
+        "gif": 40318
+      },
+      "sha256": {
+        "svg": "f6a7a6d43d063b7feb9ea7e05b4cf9f87d7ded9f73ce27ff1c1d48855dec4d21",
+        "apng": "75adebedc1700ec49864a4cce9817283cc9f29fc584a8b20d75d8e3683011417",
+        "webp": "e129077643f083a4e213c86c051a32b9bafcfddb83a21f3fd20495a7ec95287c",
+        "gif": "04425635da6dccdc8ee0f9fe598c2fa6ebf2352a82704749e2e0c19fea47b568"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr01-strawberry-pal",
+      "title": "Strawberry Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr01-strawberry-pal.svg",
+        "apng": "assets/apng/fr01-strawberry-pal.png",
+        "webp": "assets/webp/fr01-strawberry-pal.webp",
+        "gif": "assets/gif/fr01-strawberry-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 9913,
+        "apng": 81027,
+        "webp": 47894,
+        "gif": 34309
+      },
+      "sha256": {
+        "svg": "059916f76462317cb2d966fc7482b4c3c400682b48988d9dfc7eeb124b0db66f",
+        "apng": "a259aabd029282db535892d956c807668caf244ef52ee22636184f7d2a485dd4",
+        "webp": "0c8e340522d6a1a0395978025fcb6b877cc50519726ecdc42314bc3f44bec1e3",
+        "gif": "6571460d3040b44ecf116d2824819e42a27b9f1811bfcfc5da4225b2af71d534"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr02-peach-pal",
+      "title": "Peach Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr02-peach-pal.svg",
+        "apng": "assets/apng/fr02-peach-pal.png",
+        "webp": "assets/webp/fr02-peach-pal.webp",
+        "gif": "assets/gif/fr02-peach-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 12064,
+        "apng": 87218,
+        "webp": 50922,
+        "gif": 43176
+      },
+      "sha256": {
+        "svg": "badcd3e93f173fd6301b5f90b9b3ff2b2ecda8ce326a70e9154e452e3f4ecdfc",
+        "apng": "c31775ecbb20f0ebadbc8d698eda79bfa60b86446f2f8d37a11f7a2f0e88d1c2",
+        "webp": "9204f799da837fe4cd14734c8f9ab1e03dc497e240767319e59bd6986afb8586",
+        "gif": "889adce4dfb270a37d8de0872189aff697b83157a790fc15ca3938d401861f39"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr03-avocado-pal",
+      "title": "Avocado Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr03-avocado-pal.svg",
+        "apng": "assets/apng/fr03-avocado-pal.png",
+        "webp": "assets/webp/fr03-avocado-pal.webp",
+        "gif": "assets/gif/fr03-avocado-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 11236,
+        "apng": 95835,
+        "webp": 59584,
+        "gif": 48808
+      },
+      "sha256": {
+        "svg": "1a42af504606e62c8f6bc657ccbe97ef35a4e782af26d04e83536d72a5fb3172",
+        "apng": "83a4ab85003470b4ee18fabb62278a50cd1405c34a2445cc752dd73bdbf49888",
+        "webp": "bfb8212e167aabd31dd9608ef52477755a521ba6d7c455ee5d2799b3a122291f",
+        "gif": "473b99390b2c738816e68becddaa8088bcd575a86d46de27ebee3afbb42c8407"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr05-watermelon-pal",
+      "title": "Watermelon Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr05-watermelon-pal.svg",
+        "apng": "assets/apng/fr05-watermelon-pal.png",
+        "webp": "assets/webp/fr05-watermelon-pal.webp",
+        "gif": "assets/gif/fr05-watermelon-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 12660,
+        "apng": 84535,
+        "webp": 61722,
+        "gif": 37700
+      },
+      "sha256": {
+        "svg": "3ce594b5faaa787b42bb1e40f8cb59aa4097713332a5da127bc79ee5335a3857",
+        "apng": "db7823e8e3bbf234ebace27f8299db04a7967b30e1650aeb3d78753fba344507",
+        "webp": "bbfea7939caca15f9ac7cdd23b72d0719920cfe5f64c47bdaae16433e311c0ba",
+        "gif": "4d57d350e7f7e431712275f1b3d52e86e4efb4653a581d6abf16251eb9cedd7b"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr06-pineapple-pal",
+      "title": "Pineapple Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr06-pineapple-pal.svg",
+        "apng": "assets/apng/fr06-pineapple-pal.png",
+        "webp": "assets/webp/fr06-pineapple-pal.webp",
+        "gif": "assets/gif/fr06-pineapple-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10748,
+        "apng": 88263,
+        "webp": 55086,
+        "gif": 37457
+      },
+      "sha256": {
+        "svg": "6223a20b1a9a3801b153ba18d080dda7dc8b1036e7318821e102a727476b0c9f",
+        "apng": "9c8efaf4f424adb51e0f48ea454b49f95c6b48baaafad8399b88d1c5a780b79c",
+        "webp": "a47ba3f68586c6ee55f9131727f9ac60facd68e79fca7650108965b7ab43bcba",
+        "gif": "eb0d0f3ae6dd68f3228253c01b1d6f62dc56d35957ef545ec04a9d748f615bff"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr07-cherry-twins-pal",
+      "title": "Cherry Twins Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr07-cherry-twins-pal.svg",
+        "apng": "assets/apng/fr07-cherry-twins-pal.png",
+        "webp": "assets/webp/fr07-cherry-twins-pal.webp",
+        "gif": "assets/gif/fr07-cherry-twins-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10745,
+        "apng": 85776,
+        "webp": 59174,
+        "gif": 42045
+      },
+      "sha256": {
+        "svg": "169ee5487e5ecefb302194dc0777eaf182a8b5c4ca52768f99e01d84b92675c3",
+        "apng": "7eb1668207a340c2da7b1d7ec7c18a8b91d7a12203509cc5baf89e581333a17d",
+        "webp": "e7032efd2003784d9066ffb8086c921938d7a1d3e3b253973fd37ab1a308863d",
+        "gif": "d39cf7e3bf7417c2514e518458ca4cc7d405d79a9cd0787b78926c0e45a10bd1"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr08-lemon-pal",
+      "title": "Lemon Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr08-lemon-pal.svg",
+        "apng": "assets/apng/fr08-lemon-pal.png",
+        "webp": "assets/webp/fr08-lemon-pal.webp",
+        "gif": "assets/gif/fr08-lemon-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 10912,
+        "apng": 81284,
+        "webp": 52562,
+        "gif": 35511
+      },
+      "sha256": {
+        "svg": "2ef159012cc9604bb0807b9ddc470dbeeb5308f7f6af2b14f0bd7e1a85de2b28",
+        "apng": "83f91d0d7191f88658fcbae8fd2f942f633d1078609d4ec15bea0d7bccda26f1",
+        "webp": "8c7d77cffbce3a9bdf14a5eb95ceb747d28c5268ab81037c491dc067a5188241",
+        "gif": "c9e8fb22b87cceb239d3ba613dabdd6431ce69bb3a14b566e24450680358be86"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr09-grape-pal",
+      "title": "Grape Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr09-grape-pal.svg",
+        "apng": "assets/apng/fr09-grape-pal.png",
+        "webp": "assets/webp/fr09-grape-pal.webp",
+        "gif": "assets/gif/fr09-grape-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 9086,
+        "apng": 80494,
+        "webp": 49198,
+        "gif": 33217
+      },
+      "sha256": {
+        "svg": "ab297732b93f9741330c4091deba9af69667cc0faf2af108b5fc9bb8d05d3477",
+        "apng": "3947808c431002e4ab047a5748a0cbfda9d1b771a63dedad62c7678394c4d904",
+        "webp": "0086b85b8fb4730ae151b2ef340fbfd3531583f8719e0edf06a4d0a638c169d2",
+        "gif": "531f9086bad85d1233c55957115a7d3a9e98c4b6be28c1d98a3e34ba79a8c738"
+      },
+      "line_apng_pass": true,
+      "imessage_pass": true
+    },
+    {
+      "slug": "fr10-pear-pal",
+      "title": "Pear Pal",
+      "category": "objects",
+      "theme": "fruit",
+      "files": {
+        "svg": "assets/svg/fr10-pear-pal.svg",
+        "apng": "assets/apng/fr10-pear-pal.png",
+        "webp": "assets/webp/fr10-pear-pal.webp",
+        "gif": "assets/gif/fr10-pear-pal.gif"
+      },
+      "sizes_bytes": {
+        "svg": 11341,
+        "apng": 84089,
+        "webp": 51424,
+        "gif": 36841
+      },
+      "sha256": {
+        "svg": "5d219565d13806dc95649e0f08a60f02b910ef0d2d90f24a726824e0508896b6",
+        "apng": "67885f03ecb152b724569fe519c61f7c518ef2c39277cfd0427d3bc9575ea222",
+        "webp": "4f26840ce74f5730bb72c4f2708861c5d1a8e55da2fdc214edec423020048857",
+        "gif": "88b2a0c113e82502a92e96fdedfa9ac43b461d35fbeeab11d2276a8f875c0c2e"
       },
       "line_apng_pass": true,
       "imessage_pass": true
