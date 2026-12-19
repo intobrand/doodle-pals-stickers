@@ -1,13 +1,13 @@
 ---
 name: doodle-pals-stickers
 description: Create original hand-drawn crayon stickers and animate them in the Doodle Pals style. Use for new sticker designs, subtle motion, and export checks.
-version: 1.1.0
+version: 1.1.1
 category: sticker
 title: Doodle Pals Stickers Style Skill
 license: intobrand Free Commercial License v1.0
 ---
 
-# Doodle Pals Stickers Style Skill (v1.1.0)
+# Doodle Pals Stickers Style Skill (v1.1.1)
 
 Author new hand-drawn crayon animated stickers in the **Doodle Pals** visual language using a two-phase pipeline: pure-vector fine-crayon static craft (`512x512` SVG) followed by restrained micro-motion export (`320x320` transparent Animated WebP, APNG, and GIF).
 

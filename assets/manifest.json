@@ -1,7 +1,7 @@
 {
   "name": "doodle-pals-stickers",
-  "version": "1.1.0",
-  "count": 34,
+  "version": "1.1.1",
+  "count": 27,
   "canvas_static_px": 512,
   "canvas_export_px": 320,
   "frames": 12,
@@ -113,32 +113,6 @@
       "imessage_pass": true
     },
     {
-      "slug": "05-sprout-star-pal",
-      "title": "Sprout Star Pal",
-      "category": "objects",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/05-sprout-star-pal.svg",
-        "webp": "assets/webp/05-sprout-star-pal.webp",
-        "apng": "assets/apng/05-sprout-star-pal.png",
-        "gif": "assets/gif/05-sprout-star-pal.gif"
-      },
-      "sizes_bytes": {
-        "svg": 17101,
-        "webp": 69264,
-        "apng": 105453,
-        "gif": 46666
-      },
-      "sha256": {
-        "svg": "d58b9ebdfc71d694db456654fafbe623c4f490bbdd1e4ad297c35b1703f55cfa",
-        "webp": "c64b4a83cc0c1a7d31ca5ffc9da428821225dad7ea3676a87206ef2884c4f9dd",
-        "apng": "f46f279bab270b31515bba87c24c70954c1341b13e96ee74681cbdbe4a957817",
-        "gif": "e13e45edf3c0c6c203fb049b953c466cabb52a09392b43291a54bc195c638452"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
       "slug": "06-goofy-party-donut",
       "title": "Goofy Party Donut",
       "category": "objects",
@@ -160,110 +134,6 @@
         "webp": "975df113ba4a20e90be3453b77ce6a5fe6ed03e40cfab189a904a1cef93ddb11",
         "apng": "4d5631f04d8ec20f44afacd06876b586a015cd54e06003900205f22f12ca0cdf",
         "gif": "db5feb8841ec061e08b852495f7ff645746195b21c7dd6794149ab559addd49d"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "07-berry-fluff-cat",
-      "title": "Berry Fluff Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/07-berry-fluff-cat.svg",
-        "webp": "assets/webp/07-berry-fluff-cat.webp",
-        "apng": "assets/apng/07-berry-fluff-cat.png",
-        "gif": "assets/gif/07-berry-fluff-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 15806,
-        "webp": 69756,
-        "apng": 106388,
-        "gif": 46126
-      },
-      "sha256": {
-        "svg": "9012ba0ffbee5750009fea69a08801fad1a52d7362eff75082cee20032c3388d",
-        "webp": "c127c965ac2774f6a69f7c361207a6db1419c221acb5b25f53259ef0f4dc0c18",
-        "apng": "f7f814ad14187e2885eb480ec96becac20a5c9aa22b97236333f1f12a6d2a232",
-        "gif": "998f97de37358f817859520668c5601e013860a15a34a1f8c4e6166b84a95954"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "08-gray-chick-cat",
-      "title": "Gray Chick Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/08-gray-chick-cat.svg",
-        "webp": "assets/webp/08-gray-chick-cat.webp",
-        "apng": "assets/apng/08-gray-chick-cat.png",
-        "gif": "assets/gif/08-gray-chick-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 13370,
-        "webp": 64712,
-        "apng": 108001,
-        "gif": 44654
-      },
-      "sha256": {
-        "svg": "c8e6fe5ff0383106f5ccea68260e0e17efc6f7eb7e92c3114c3d9f53a123818c",
-        "webp": "65c92df45d9113033dc113a0055ad7d9b5022c856c34f2c9d1aaab68df9415c7",
-        "apng": "57e82508e24e0e735fc911b608be032c45a36b9543d2cb49df1e31ca4c613776",
-        "gif": "df245de88fe2ae4d602ed5809d045fdfbac94312dec7ba691bbcf5d5fd8b6d9e"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "09-gentleman-bow-cat",
-      "title": "Gentleman Bow Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/09-gentleman-bow-cat.svg",
-        "webp": "assets/webp/09-gentleman-bow-cat.webp",
-        "apng": "assets/apng/09-gentleman-bow-cat.png",
-        "gif": "assets/gif/09-gentleman-bow-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 20570,
-        "webp": 66250,
-        "apng": 118718,
-        "gif": 51570
-      },
-      "sha256": {
-        "svg": "acef3186fad5c0298c882d2aa3d6ae3fa64e86cb3803645e191c59800f7f2b6a",
-        "webp": "4cab3fa5c44666b50aed10866f8f97eb8d8d3ccaa0c82a04e5f5ee22dff3f9ce",
-        "apng": "52130c16f4251bd5c95a42f4f86e36bbe27732db6e3d236c81ccc6cc7716d94c",
-        "gif": "be0cbf09ca3de0bef7a8181e572e52296d0dc0ec3b9f67fd7987131df641728f"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "10-sleepy-teal-cat",
-      "title": "Sleepy Teal Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/10-sleepy-teal-cat.svg",
-        "webp": "assets/webp/10-sleepy-teal-cat.webp",
-        "apng": "assets/apng/10-sleepy-teal-cat.png",
-        "gif": "assets/gif/10-sleepy-teal-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 14694,
-        "webp": 68782,
-        "apng": 107362,
-        "gif": 49161
-      },
-      "sha256": {
-        "svg": "52da6b3c84c7ff5ff058ef66b43ccabc0ae05b4b2688e50d745bd669e46a5f22",
-        "webp": "4cdf64c101cb034e77788d4d97dec17aa4ed7f0d96394843b1a8ee4171b1f8ae",
-        "apng": "361d6a2bae53ef4f092a91f56d70c2e7feb108504b93c74e3d5461c9327ccfd6",
-        "gif": "f8a09bc1c82c8b06624d2fb04ba881903ce33d2dcd0111e30f128d9446b7c099"
       },
       "line_apng_pass": true,
       "imessage_pass": true
@@ -342,58 +212,6 @@
         "webp": "beb80fc2bd8d19f34c19ec5e00ebeda4cd1bfe68df60a74e938903964c1e051d",
         "apng": "e9fac5a681f1fc5f3be18551c4fbbce2274be93e504f34ee8cc12378cbee7198",
         "gif": "8dba472164a2446d01aaa780ac27b89d908c1521a726410babdef467a8cbc683"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "14-calico-ribbon-cat",
-      "title": "Calico Ribbon Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/14-calico-ribbon-cat.svg",
-        "webp": "assets/webp/14-calico-ribbon-cat.webp",
-        "apng": "assets/apng/14-calico-ribbon-cat.png",
-        "gif": "assets/gif/14-calico-ribbon-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 16862,
-        "webp": 75454,
-        "apng": 123477,
-        "gif": 49591
-      },
-      "sha256": {
-        "svg": "bd3ef0e5c10ed6ca22f8dd7568f85fe87f8704398f825f93c892d6e081323471",
-        "webp": "2a83ad7b5cd9fcfbbce1504cb7ef34ab576b8f9bb6060e98a59590d4ae2ef655",
-        "apng": "c8d7d60c89be851de0d0e039edd07bbb37cf62b5c3d047c78bd5c957ae8c7167",
-        "gif": "d1a0fca3a6dd48789970fd90decc1f328bbed12965fc45619f9f15d9fc644d01"
-      },
-      "line_apng_pass": true,
-      "imessage_pass": true
-    },
-    {
-      "slug": "15-coral-tri-cat",
-      "title": "Coral Tri Cat",
-      "category": "animals",
-      "theme": "everyday",
-      "files": {
-        "svg": "assets/svg/15-coral-tri-cat.svg",
-        "webp": "assets/webp/15-coral-tri-cat.webp",
-        "apng": "assets/apng/15-coral-tri-cat.png",
-        "gif": "assets/gif/15-coral-tri-cat.gif"
-      },
-      "sizes_bytes": {
-        "svg": 11163,
-        "webp": 60800,
-        "apng": 90696,
-        "gif": 44193
-      },
-      "sha256": {
-        "svg": "4924581c8d5d76bc7c62bdc12fc622903ea79e3240ead960c22f862079eef612",
-        "webp": "1ce99407a269c8d82e968bc1f51bf53d130ddc7bdde1d1072943ba1084e410d4",
-        "apng": "bd648967b093be120e8d9c1ed1d8410dd04d1f169c051e55a9398cdef151d04c",
-        "gif": "aa15c650413b89b00d593d160a52df52f25c3f892de8429dd2921a3152029055"
       },
       "line_apng_pass": true,
       "imessage_pass": true

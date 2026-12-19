@@ -1,10 +1,10 @@
 {
   "name": "doodle-pals-stickers",
   "title": "Doodle Pals Stickers",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "category": "sticker",
-  "count": 34,
-  "everyday_count": 23,
+  "count": 27,
+  "everyday_count": 16,
   "christmas_count": 11,
   "canvas_static_px": 512,
   "canvas_export_px": 320,
