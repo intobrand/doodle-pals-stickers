@@ -34,7 +34,7 @@ Author new hand-drawn crayon animated stickers in the **Doodle Pals** visual lan
 - **Platform Export Standard**: `320x320` transparent background, `12 frames @ 10 fps` (`1.2 s` seamless loop) in Animated WebP, APNG, and GIF. Must pass **LINE APNG <= 300 KB** and **iMessage <= 500 KB**.
 
 ## 3. Strict Verification
-Run the bundled auditor before shipping new stickers:
+Point the auditor at your project output folder with svg/, webp/, apng/ and gif/ subfolders:
 ```bash
-python3 scripts/sticker_audit.py assets/ --strict
+python3 scripts/sticker_audit.py path/to/output/ --strict
 ```

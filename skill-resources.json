@@ -1,0 +1,126 @@
+{
+  "name": "doodle-pals-stickers",
+  "version": "1.2.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1109,
+      "sha256": "27ce9b7e5b4a3895196ab4775ecd55885ffcb5b6e280aef069c5d53481492270"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 843,
+      "sha256": "7594f6392ffc4c02e34c7f788f86b9147a2f7cf48d806966640f05e6e1134710"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 3431,
+      "sha256": "94c9d2081369c0d7f16cd75248f618414aa4c65b574de9e79f9cef22890f6e89"
+    },
+    {
+      "id": "resource:examples/svg/01-party-tabby-cat.svg",
+      "path": "examples/svg/01-party-tabby-cat.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 20574,
+      "sha256": "d9e1235c82a622b8b516998c4617900c4ac65b8334bc53c3f501545c99355e82"
+    },
+    {
+      "id": "resource:examples/svg/03-apple-red-panda.svg",
+      "path": "examples/svg/03-apple-red-panda.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 14796,
+      "sha256": "95eabcddb52749ea0c3131ccf0bab854c8370ccfb5172aba9ffededf83e0f375"
+    },
+    {
+      "id": "resource:examples/svg/04-tilted-xmas-tree.svg",
+      "path": "examples/svg/04-tilted-xmas-tree.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 13237,
+      "sha256": "ab18d0d846c2c2b320efe38d147ae485e4af8e397362e69ae85dfac082daf34a"
+    },
+    {
+      "id": "resource:examples/svg/24-warm-toast-pal.svg",
+      "path": "examples/svg/24-warm-toast-pal.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 11530,
+      "sha256": "98980bf346517951aba64899eb4d2f848925e96b87928eef2d3cf57e0a099726"
+    },
+    {
+      "id": "resource:examples/svg/x01-santa-hat-cat.svg",
+      "path": "examples/svg/x01-santa-hat-cat.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 18328,
+      "sha256": "67e4aea800dbd3d03e912bb1881bc572072872db321829de1b804ffadc4bffcb"
+    },
+    {
+      "id": "resource:examples/webp/01-party-tabby-cat.webp",
+      "path": "examples/webp/01-party-tabby-cat.webp",
+      "media_type": "image/webp",
+      "bytes": 80472,
+      "sha256": "d42c081d53677b3f06422c9d683b50a2ea12e9168a5aac4aa696b8688c10b953"
+    },
+    {
+      "id": "resource:examples/webp/03-apple-red-panda.webp",
+      "path": "examples/webp/03-apple-red-panda.webp",
+      "media_type": "image/webp",
+      "bytes": 76144,
+      "sha256": "a91b27389a582ec6acf3b707f01d11192d98fcc8def7ace7d6ad091c7dae21fd"
+    },
+    {
+      "id": "resource:examples/webp/04-tilted-xmas-tree.webp",
+      "path": "examples/webp/04-tilted-xmas-tree.webp",
+      "media_type": "image/webp",
+      "bytes": 65550,
+      "sha256": "085deee98445b371f54c2264d373f8ff3cb81e629d24b1758240ad804a858ee1"
+    },
+    {
+      "id": "resource:examples/webp/24-warm-toast-pal.webp",
+      "path": "examples/webp/24-warm-toast-pal.webp",
+      "media_type": "image/webp",
+      "bytes": 63398,
+      "sha256": "1b56db7759524a78a0f62f8c6d664a409de13c960caf280d27bde43510ba92e4"
+    },
+    {
+      "id": "resource:examples/webp/x01-santa-hat-cat.webp",
+      "path": "examples/webp/x01-santa-hat-cat.webp",
+      "media_type": "image/webp",
+      "bytes": 75986,
+      "sha256": "94a4806149e30c07e2e502e78d2bb10dfac066547b4e82de1870af26afd7448d"
+    },
+    {
+      "id": "resource:references/assets.md",
+      "path": "references/assets.md",
+      "media_type": "text/markdown",
+      "bytes": 324,
+      "sha256": "ec5c493f8cefd646b1be0192957a00e75666fda9a358c2e458ecde807192fc9f"
+    },
+    {
+      "id": "resource:scripts/crayon_brush.py",
+      "path": "scripts/crayon_brush.py",
+      "media_type": "text/x-python",
+      "bytes": 10754,
+      "sha256": "5c64c9814b9dadac2057fb0ef4bb701ec3b28b2e10870b013b85d794ebf3397a"
+    },
+    {
+      "id": "resource:scripts/sticker_audit.py",
+      "path": "scripts/sticker_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 2049,
+      "sha256": "ff42092b34cf59d45241bb6dd432c0f5525ec5153b626704e89b30c7711e2c69"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 832,
+      "sha256": "2028e30390e1c086b1a7bb6d65259ab44fd3cbc7ea935e5c8db6d5134ff0702a"
+    }
+  ]
+}

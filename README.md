@@ -1,24 +1,17 @@
 # Doodle Pals Stickers
 
-[Preview the collection](https://intobrand.design/stickers/doodle-pals) · [Asset guide](references/assets.md) · [License](LICENSE.txt)
+Product v1.2.0 · 45 designs · [Preview the collection](https://intobrand.design/stickers/doodle-pals) · [Download all 45 designs](https://intobrand.design/doodle-pals-stickers.zip)
 
-## Install the style skill
+Draw layered SVG characters and animate them over 12 frames. Compare the supplied stills with their motion examples before exporting WebP, APNG and GIF.
+
+## Install the design skill
 
 ```sh
 npx skills add intobrand/doodle-pals-stickers
 ```
 
-Choose your agent when prompted. For the artwork alone, browse [assets](assets/) or download the [asset pack](https://intobrand.design/doodle-pals-stickers.zip).
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
 
-## Version 1.2.0
+## License
 
-Full release archive combining all 45 animated Doodle Pals stickers (SVG + WebP + APNG + GIF) with the matching Doodle Pals Stickers Style Skill, crayon brush helper, anchor examples, and strict auditor.
-
-This version adds 9 New Year stickers and 9 fruit stickers. The 16 everyday and 11 Christmas stickers keep their original file names.
-
-## Included Files
-
-- `assets/svg/`, `assets/webp/`, `assets/apng/`, `assets/gif/` — All 45 stickers across 4 formats (180 files).
-- `assets/manifest.json` & `spec.json` — Complete machine-readable catalog and style tokens.
-- `SKILL.md`, `scripts/crayon_brush.py`, `scripts/sticker_audit.py`, `examples/` — Complete Style Skill toolkit.
-- `LICENSE.txt` — intobrand Free Commercial License v1.0.
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.

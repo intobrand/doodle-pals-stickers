@@ -1,10 +1,5 @@
-# Doodle Pals Stickers asset guide
+# Doodle Pals Stickers
 
-45 animated stickers in WebP, APNG and GIF, with SVG originals. See the [asset manifest](../assets/manifest.json) for file names and the [specification](../spec.json) for design values.
+[Preview the collection](https://intobrand.design/stickers/doodle-pals) · [Download all 45 designs](https://intobrand.design/doodle-pals-stickers.zip)
 
-- [assets/svg/](../assets/svg/) — 45 files
-- [assets/webp/](../assets/webp/) — 45 files
-- [assets/apng/](../assets/apng/) — 45 files
-- [assets/gif/](../assets/gif/) — 45 files
-
-[Style skill](../SKILL.md) · [License](../LICENSE.txt)
+The download has its own manifest.json inside the assets folder. The installed [Skill](../SKILL.md) uses [its own index](../skill-resources.json).
